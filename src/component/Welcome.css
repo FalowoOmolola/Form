@@ -1,0 +1,14 @@
+.welcomeBtn{
+    background-color: #800080;
+    border: 2px solid white;
+    width: 100px;
+    margin: 5px;
+    padding: 5px 5px;
+    color: white;
+}
+
+.welcomeBtn:hover{
+    background-color: white;
+    color: #800080;
+    border: 2px solid#800080;
+}
